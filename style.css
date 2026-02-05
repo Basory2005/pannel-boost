@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #0f172a; color: white; margin:0; padding:20px; }
+header { text-align:center; margin-bottom:20px; }
+h1 { color:#22c55e; }
+input, button { padding:10px; margin:5px; border-radius:6px; border:none; }
+button { background-color:#22c55e; color:white; cursor:pointer; transition:0.3s; }
+button:hover { background-color:#16a34a; }
+pre { background:#1e293b; padding:15px; margin-top:15px; border-radius:8px; overflow-x:auto; }
+.actions, .order-form, .status { margin-bottom:20px; }
+@media (max-width:600px){ input, button { width:100%; box-sizing:border-box; } }
